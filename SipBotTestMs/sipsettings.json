@@ -1,0 +1,34 @@
+{
+  "SipSettings": {
+    "configs": [
+      {
+        "server": "sip:pbx.example.com",
+        "port": 50064,
+        "username": "101",
+        "password": "",
+        "fromname": "101"
+      },
+      {
+        "server": "sip:pbx.example.com",
+        "port": 50063,
+        "username": "<extension>",
+        "password": "",
+        "fromname": "<extension>"
+      },
+      {
+        "server": "sip:pbx.example.com",
+        "port": 50061,
+        "username": "103",
+        "password": "",
+        "fromname": "103"
+      },
+      {
+        "server": "sip:pbx.example.com",
+        "port": 50062,
+        "username": "104",
+        "password": "",
+        "fromname": "104"
+      }
+    ]
+  }
+}
